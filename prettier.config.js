@@ -5,4 +5,6 @@ export default {
   tabWidth: 2,
   printWidth: 100,
   endOfLine: "lf",
+
+  plugins: ["prettier-plugin-tailwindcss"],
 };
